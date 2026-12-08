@@ -1,65 +1,602 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Live Workspace</title>
-    
-    <meta name="naver-site-verification" content="95180f83de52241df513d9f693dcf3067ab441b8" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>윤진의 작업실 — 직접 만든 웹 앱·게임 18개 (jini5098)</title>
+<meta name="description" content="윤진(jini5098)이 직접 기획하고 코딩해 GitHub Pages에 올린 웹 앱과 게임 18개를 한곳에 모았습니다. 9패드 송메이커, 로봇뚝딱, PITCH 11, 리플룬, 오늘채비 등 설치 없이 바로 열리는 프로젝트 모음.">
+<meta name="author" content="윤진 (jini5098)">
+<meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<meta name="naver-site-verification" content="95180f83de52241df513d9f693dcf3067ab441b8">
+<link rel="canonical" href="https://jini5098.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            background-color: #fefce8; /* 앱 배경색과 동일한 연한 노란색 */
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            color: #0f172a;
-        }
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="윤진의 작업실">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="윤진의 작업실 — 직접 만든 웹 앱·게임 18개">
+<meta property="og:description" content="윤진이 직접 만들고 웹에 올린 앱과 게임을 한곳에. 9패드 송메이커, 로봇뚝딱, PITCH 11, 리플룬까지 설치 없이 바로 열려요.">
+<meta property="og:url" content="https://jini5098.github.io/">
+<meta property="og:image" content="https://jini5098.github.io/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="윤진의 작업실 — 직접 만든 웹 앱과 게임 18개를 모은 포트폴리오 첫 화면">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="윤진의 작업실 — 직접 만든 웹 앱·게임 18개">
+<meta name="twitter:description" content="윤진이 직접 만들고 웹에 올린 앱과 게임을 한곳에 모았습니다.">
+<meta name="twitter:image" content="https://jini5098.github.io/og-cover.png">
 
-        /* 빙글빙글 도는 로딩 애니메이션 */
-        .spinner {
-            width: 60px;
-            height: 60px;
-            border: 6px solid #fef08a; /* 연한 테두리 */
-            border-top: 6px solid #facc15; /* 진한 노란색 포인트 */
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-            margin-bottom: 24px;
-        }
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://jini5098.github.io/#website",
+      "url": "https://jini5098.github.io/",
+      "name": "윤진의 작업실",
+      "alternateName": "jini5098 works",
+      "inLanguage": "ko-KR",
+      "description": "윤진(jini5098)이 직접 만든 웹 앱과 게임을 모은 포트폴리오.",
+      "publisher": { "@id": "https://jini5098.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://jini5098.github.io/#person",
+      "name": "윤진",
+      "alternateName": "jini5098",
+      "url": "https://github.com/jini5098",
+      "knowsAbout": ["웹 개발", "HTML", "CSS", "JavaScript", "게임 만들기"]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://jini5098.github.io/#page",
+      "url": "https://jini5098.github.io/",
+      "name": "윤진의 작업실 — 만든 것들",
+      "isPartOf": { "@id": "https://jini5098.github.io/#website" },
+      "about": { "@id": "https://jini5098.github.io/#person" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "직접 만든 웹 프로젝트 18개",
+        "numberOfItems": 18,
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "PITCH 11 · AI 풋볼 클럽", "url": "https://jini5098.github.io/play/" },
+          { "@type": "ListItem", "position": 2, "name": "9패드 송메이커", "url": "https://jini5098.github.io/sampler/" },
+          { "@type": "ListItem", "position": 3, "name": "로봇뚝딱", "url": "https://jini5098.github.io/bot/" },
+          { "@type": "ListItem", "position": 4, "name": "리플룬 Riplune", "url": "https://riplune.github.io/" },
+          { "@type": "ListItem", "position": 5, "name": "심심정원", "url": "https://jini5098.github.io/toy/" },
+          { "@type": "ListItem", "position": 6, "name": "오늘채비", "url": "https://jini5098.github.io/chaebi/" },
+          { "@type": "ListItem", "position": 7, "name": "가만", "url": "https://jini5098.github.io/gaman/" },
+          { "@type": "ListItem", "position": 8, "name": "감정 날씨 일기", "url": "https://jini5098.github.io/365/" },
+          { "@type": "ListItem", "position": 9, "name": "동글 변환기", "url": "https://jini5098.github.io/file/" },
+          { "@type": "ListItem", "position": 10, "name": "타이포 스튜디오", "url": "https://jini5098.github.io/typo/" },
+          { "@type": "ListItem", "position": 11, "name": "나란히 — 오늘의 기록", "url": "https://jini5098.github.io/with/" },
+          { "@type": "ListItem", "position": 12, "name": "파스타 마피아", "url": "https://jini5098.github.io/pasta/" },
+          { "@type": "ListItem", "position": 13, "name": "초능력 서바이벌: 에볼루션", "url": "https://jini5098.github.io/shooter/" },
+          { "@type": "ListItem", "position": 14, "name": "손맛 샘플러", "url": "https://jini5098.github.io/song/" },
+          { "@type": "ListItem", "position": 15, "name": "Live Workspace", "url": "https://jini5098.github.io/Canvas/" },
+          { "@type": "ListItem", "position": 16, "name": "우리반 광장", "url": "https://jini5098.github.io/-/" },
+          { "@type": "ListItem", "position": 17, "name": "NEXUS Tablet OS", "url": "https://jini5098.github.io/nexus-os/" },
+          { "@type": "ListItem", "position": 18, "name": "LOG — 여행 영어", "url": "https://jini5098.github.io/LOG/" }
+        ]
+      }
+    }
+  ]
+}
+</script>
 
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
+<style>
+  :root {
+    --bg: #fbfaf6;
+    --surface: #ffffff;
+    --surface-2: #f4f1e8;
+    --ink: #14161a;
+    --muted: #5b6270;
+    --line: #e5e0d4;
+    --accent: #eab308;
+    --accent-soft: #fef3c7;
+    --on-accent: #1b1a14;
+    --shadow: 0 1px 2px rgba(20, 22, 26, .05), 0 8px 24px rgba(20, 22, 26, .06);
+    --radius: 18px;
+    --max: 1120px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0d12;
+      --surface: #12151c;
+      --surface-2: #171b24;
+      --ink: #f2f4f8;
+      --muted: #9aa2b1;
+      --line: #242936;
+      --accent: #facc15;
+      --accent-soft: #2a2410;
+      --on-accent: #17150c;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 30px rgba(0, 0, 0, .35);
+    }
+  }
+  html[data-theme="light"] {
+    --bg: #fbfaf6; --surface: #ffffff; --surface-2: #f4f1e8; --ink: #14161a; --muted: #5b6270;
+    --line: #e5e0d4; --accent: #eab308; --accent-soft: #fef3c7; --on-accent: #1b1a14;
+    --shadow: 0 1px 2px rgba(20, 22, 26, .05), 0 8px 24px rgba(20, 22, 26, .06);
+  }
+  html[data-theme="dark"] {
+    --bg: #0b0d12; --surface: #12151c; --surface-2: #171b24; --ink: #f2f4f8; --muted: #9aa2b1;
+    --line: #242936; --accent: #facc15; --accent-soft: #2a2410; --on-accent: #17150c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 30px rgba(0, 0, 0, .35);
+  }
 
-        .loading-text {
-            font-size: 18px;
-            font-weight: 800;
-            margin-bottom: 8px;
-        }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
+      "Noto Sans KR", "Segoe UI", "Malgun Gothic", system-ui, sans-serif;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+  }
+  [hidden] { display: none !important; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
-        .loading-subtext {
-            font-size: 14px;
-            color: #64748b;
-        }
-    </style>
+  .wrap { width: min(100% - 40px, var(--max)); margin-inline: auto; }
+  @media (max-width: 520px) { .wrap { width: min(100% - 28px, var(--max)); } }
+
+  .skip {
+    position: absolute; left: 12px; top: -60px; z-index: 100;
+    background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px;
+    text-decoration: none; font-weight: 700;
+  }
+  .skip:focus { top: 12px; }
+
+  .top {
+    position: sticky; top: 0; z-index: 30;
+    background: color-mix(in srgb, var(--bg) 86%, transparent);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    text-decoration: none; font-weight: 800; letter-spacing: -.02em; font-size: 17px;
+  }
+  .mark { width: 26px; height: 26px; flex: none; }
+  .nav { display: flex; align-items: center; gap: 8px; }
+  .nav a, .theme {
+    font: inherit; font-size: 14px; font-weight: 600;
+    color: var(--muted); text-decoration: none;
+    padding: 9px 12px; border-radius: 10px; border: 1px solid transparent;
+    background: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .nav a:hover, .theme:hover { color: var(--ink); background: var(--surface-2); }
+  .theme svg { width: 17px; height: 17px; }
+  .icon-sun { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .icon-sun { display: block; }
+    .icon-moon { display: none; }
+  }
+  html[data-theme="light"] .icon-sun { display: none; }
+  html[data-theme="light"] .icon-moon { display: block; }
+  html[data-theme="dark"] .icon-sun { display: block; }
+  html[data-theme="dark"] .icon-moon { display: none; }
+
+  .hero { padding: 72px 0 40px; position: relative; }
+  .hero::before {
+    content: ""; position: absolute; top: -40px; left: 50%; transform: translateX(-50%);
+    width: 100vw; height: 460px; z-index: -1;
+    background:
+      radial-gradient(560px 260px at 22% 0%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 72%),
+      radial-gradient(520px 240px at 86% 14%, color-mix(in srgb, #60a5fa 16%, transparent), transparent 74%);
+    pointer-events: none;
+  }
+  .eyebrow {
+    margin: 0 0 14px; font-size: 12px; font-weight: 800; letter-spacing: .18em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  h1 { margin: 0; font-size: clamp(34px, 6.4vw, 58px); line-height: 1.12; letter-spacing: -.035em; font-weight: 850; }
+  h1 .h1sub {
+    display: block; margin-top: 12px; font-size: clamp(17px, 2.6vw, 23px);
+    line-height: 1.45; font-weight: 600; letter-spacing: -.01em; color: var(--muted);
+  }
+  h1 .hl { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--accent) 55%, transparent) 62%); }
+  .lead { margin: 26px 0 0; max-width: 640px; font-size: 16.5px; color: var(--muted); }
+  .stats {
+    display: flex; flex-wrap: wrap; gap: 10px; margin: 30px 0 0; padding: 0; list-style: none;
+  }
+  .stats li {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 8px 16px; font-size: 13.5px; font-weight: 650; color: var(--muted);
+    box-shadow: var(--shadow);
+  }
+  .stats b { color: var(--ink); font-size: 15px; margin-right: 4px; }
+
+  .listhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 26px 0 16px; }
+  h2 { margin: 0; font-size: clamp(22px, 3.4vw, 28px); letter-spacing: -.03em; font-weight: 800; }
+  .count { margin: 0; font-size: 13.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+  .chip {
+    font: inherit; font-size: 14px; font-weight: 650; cursor: pointer;
+    color: var(--muted); background: var(--surface); border: 1px solid var(--line);
+    padding: 8px 14px; border-radius: 999px; display: inline-flex; align-items: center; gap: 7px;
+    transition: background .15s ease, color .15s ease, border-color .15s ease, transform .15s ease;
+  }
+  .chip span { font-size: 12px; opacity: .7; font-variant-numeric: tabular-nums; }
+  .chip:hover { color: var(--ink); border-color: color-mix(in srgb, var(--ink) 30%, var(--line)); }
+  .chip[aria-pressed="true"] {
+    color: var(--on-accent); background: var(--accent); border-color: var(--accent);
+  }
+  .chip[aria-pressed="true"] span { opacity: .85; }
+
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
+    gap: 22px; padding: 0; margin: 0 0 8px; list-style: none;
+  }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; gap: 18px; } }
+
+  .card {
+    position: relative; display: flex; flex-direction: column;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; box-shadow: var(--shadow);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+  .shot { position: relative; aspect-ratio: 16 / 10; background: var(--surface-2); overflow: hidden; }
+  .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+  .cat {
+    position: absolute; top: 10px; left: 10px;
+    font-size: 11.5px; font-weight: 750; letter-spacing: .02em;
+    color: #fff; background: rgba(10, 12, 18, .58);
+    border: 1px solid rgba(255, 255, 255, .18);
+    padding: 4px 10px; border-radius: 999px; backdrop-filter: blur(6px);
+  }
+  .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card h3 { margin: 0; font-size: 18px; line-height: 1.35; letter-spacing: -.02em; font-weight: 800; }
+  .card h3 a { text-decoration: none; }
+  .card h3 a::after { content: ""; position: absolute; inset: 0; }
+  .card p { margin: 0; font-size: 14px; color: var(--muted); flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 4px 0 0; list-style: none; }
+  .tags li {
+    font-size: 11.5px; font-weight: 650; color: var(--muted);
+    background: var(--surface-2); border: 1px solid var(--line);
+    padding: 2px 9px; border-radius: 6px;
+  }
+  .foot-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 6px; }
+  .open { font-size: 13px; font-weight: 750; color: var(--ink); }
+  .open::before { content: "열어보기"; }
+  .code {
+    position: relative; z-index: 2; font-size: 12.5px; font-weight: 650; color: var(--muted);
+    text-decoration: none; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line);
+  }
+  .code:hover { color: var(--ink); background: var(--surface-2); }
+  .card:hover .open { color: color-mix(in srgb, var(--accent) 70%, var(--ink)); }
+
+  .empty { margin: 40px 0; text-align: center; color: var(--muted); }
+
+  footer {
+    margin-top: 72px; border-top: 1px solid var(--line); background: var(--surface-2);
+  }
+  .foot { padding: 34px 0 44px; display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; align-items: center; }
+  .foot p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .foot a { color: var(--ink); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent); }
+  .foot .fine { width: 100%; font-size: 12.5px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
 </head>
 <body>
+<a class="skip" href="#works">본문으로 건너뛰기</a>
 
-    <div class="spinner"></div>
-    <div class="loading-text">Live Workspace 준비 중...</div>
-    <div class="loading-subtext">잠시만 기다려주세요</div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="https://jini5098.github.io/">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="9" fill="#14161a"/>
+        <circle cx="13" cy="13" r="8" fill="#facc15"/>
+        <circle cx="19.5" cy="19.5" r="7.5" fill="#14161a"/>
+        <circle cx="19.5" cy="19.5" r="4.2" fill="#fde68a"/>
+      </svg>
+      <span>윤진의 작업실</span>
+    </a>
+    <nav class="nav" aria-label="바로가기">
+      <a target="_blank" rel="noopener" href="https://github.com/jini5098" rel="me">GitHub ↗</a>
+      <button class="theme" id="theme" type="button" aria-label="화면 테마 바꾸기">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg>
+        <span class="theme-label">테마</span>
+      </button>
+    </nav>
+  </div>
+</header>
 
-    <script>
-        // 3.5초(3500 밀리초) 동안 로딩 화면을 보여준 뒤 Canvas 앱으로 이동
-        setTimeout(function() {
-            window.location.href = "https://jini5098.github.io/Canvas/";
-        }, 3500);
-    </script>
+<main id="works">
+  <section class="hero wrap" aria-labelledby="title">
+    <p class="eyebrow">Portfolio · 2026</p>
+    <h1 id="title">윤진의 작업실<span class="h1sub">직접 만들고 웹에 올린 <span class="hl">앱과 게임 18개</span></span></h1>
+    <p class="lead">
+      코딩은 숙제가 아니라 놀이입니다. 떠오른 아이디어를 직접 만들고 GitHub Pages에 올려서
+      친구들과 같이 씁니다. 아래는 지금 실제로 열리는 것들만 골라 모은 목록이에요. 설치 없이 브라우저에서 바로 열립니다.
+    </p>
+    <ul class="stats">
+      <li><b>18</b>라이브 프로젝트</li>
+      <li><b>5</b>가지 갈래</li>
+      <li>전부 <b>무료</b>·설치 없음</li>
+      <li>2026년 12월 기준</li>
+    </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="list-title">
+    <div class="listhead">
+      <h2 id="list-title">만든 것들</h2>
+      <p class="count" id="count" aria-live="polite">18개 보는 중</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="갈래로 골라 보기">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">전체 <span>18</span></button>
+      <button class="chip" type="button" data-filter="game" aria-pressed="false">게임 <span>4</span></button>
+      <button class="chip" type="button" data-filter="music" aria-pressed="false">음악 <span>2</span></button>
+      <button class="chip" type="button" data-filter="tool" aria-pressed="false">도구 <span>3</span></button>
+      <button class="chip" type="button" data-filter="life" aria-pressed="false">생활 <span>3</span></button>
+      <button class="chip" type="button" data-filter="web" aria-pressed="false">웹앱 <span>6</span></button>
+    </div>
+    <noscript><style>.filters{display:none}.count{display:none}</style></noscript>
+
+    <ul class="grid" id="grid">
+      <li class="card" data-cat="game">
+        <div class="shot"><img src="thumbs/play.jpg" alt="PITCH 11 시작 화면 — 축구공과 클럽 대시보드" width="800" height="500" loading="eager" decoding="async"><span class="cat">게임</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/play/">PITCH 11 · AI 풋볼 클럽</a></h3>
+          <p>선수 영입부터 전술, 경기 운영까지 직접 맡는 축구 클럽 게임. 상대 팀 AI가 강화학습으로 움직여요.</p>
+          <ul class="tags"><li>축구 게임</li><li>강화학습</li><li>Canvas</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/play">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="music">
+        <div class="shot"><img src="thumbs/sampler.jpg" alt="9패드 송메이커 화면 — 패드와 시퀀서, LCD" width="800" height="500" loading="eager" decoding="async"><span class="cat">음악</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/sampler/">9패드 송메이커</a></h3>
+          <p>46종 악기와 16스텝 시퀀서, 마스터 이펙트를 담은 웹 샘플러. 기능별로 모듈을 나눠 만든 버전이에요.</p>
+          <ul class="tags"><li>Web Audio</li><li>모듈 분리</li><li>시퀀서</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/sampler">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="tool">
+        <div class="shot"><img src="thumbs/bot.jpg" alt="로봇뚝딱 3D 작업장 — 도형 팔레트와 로봇" width="800" height="500" loading="eager" decoding="async"><span class="cat">도구</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/bot/">로봇뚝딱</a></h3>
+          <p>블록 코딩으로 로봇을 조립하고 3D 작업장에서 바로 움직여 보는 메이커. 블록리·three.js는 저장소에 직접 넣어 뒀어요.</p>
+          <ul class="tags"><li>Blockly</li><li>three.js</li><li>3D</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/bot">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="web">
+        <div class="shot"><img src="thumbs/riplune.jpg" alt="리플룬 첫 화면 — 별이 빛나는 밤과 빛의 아이" width="800" height="500" loading="eager" decoding="async"><span class="cat">웹앱</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://riplune.github.io/">리플룬 Riplune</a></h3>
+          <p>이곳에 오는 모두가 빛으로 된 아이 하나를 함께 키우는 웹 앱. 색을 먹이고, 이름을 짓고, 세대를 이어요.</p>
+          <ul class="tags"><li>Supabase</li><li>함께 키우기</li><li>PWA</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/riplune/riplune.github.io">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="game">
+        <div class="shot"><img src="thumbs/toy.jpg" alt="심심정원 화면 — 놀이 목록" width="800" height="500" loading="lazy" decoding="async"><span class="cat">게임</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/toy/">심심정원</a></h3>
+          <p>모래정원·색 팔레트·무한 미로를 한데 모아 둔 작은 놀이터. 심심할 때 5분만 들르기 좋아요.</p>
+          <ul class="tags"><li>미니게임</li><li>Canvas</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/toy">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="life">
+        <div class="shot"><img src="thumbs/chaebi.jpg" alt="오늘채비 화면 — 오늘 날씨와 추천 옷" width="800" height="500" loading="lazy" decoding="async"><span class="cat">생활</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/chaebi/">오늘채비</a></h3>
+          <p>열면 바로 오늘 날씨와 시간대별 예보, 추천 옷, 챙길 것을 알려 줘요. 소리로도 읽어 줍니다.</p>
+          <ul class="tags"><li>날씨</li><li>음성 안내</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/chaebi">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="life">
+        <div class="shot"><img src="thumbs/gaman.jpg" alt="가만 화면 — 화분에 핀 꽃" width="800" height="500" loading="lazy" decoding="async"><span class="cat">생활</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/gaman/">가만</a></h3>
+          <p>가만히 두어도 창가에서 자라는 식물. 진짜 날씨를 받아 자라고, 차분한 음악이 흘러요.</p>
+          <ul class="tags"><li>식물 키우기</li><li>날씨 연동</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/gaman">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="life">
+        <div class="shot"><img src="thumbs/365.jpg" alt="감정 날씨 일기 화면 — 오늘의 마음 날씨 고르기" width="800" height="500" loading="lazy" decoding="async"><span class="cat">생활</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/365/">감정 날씨 일기</a></h3>
+          <p>오늘 마음의 날씨를 하나 고르면 한 달이 색으로 채워지는 일기. 365일을 모으는 게 목표예요.</p>
+          <ul class="tags"><li>일기</li><li>기록</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/365">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="tool">
+        <div class="shot"><img src="thumbs/file.jpg" alt="동글 변환기 소개 화면 — 우클릭으로 파일 변환" width="800" height="500" loading="lazy" decoding="async"><span class="cat">도구</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/file/">동글 변환기</a></h3>
+          <p>파일을 우클릭하면 둘레에 동그라미가 떠서 그 자리에서 형식을 바꿔 줘요. 올리고 기다리고 다시 받는 일이 없어요.</p>
+          <ul class="tags"><li>파일 변환</li><li>데스크톱 앱</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/file">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="tool">
+        <div class="shot"><img src="thumbs/typo.jpg" alt="타이포 스튜디오 시작 화면" width="800" height="500" loading="lazy" decoding="async"><span class="cat">도구</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/typo/">타이포 스튜디오</a></h3>
+          <p>엔트리 타이포그래피를 블록으로 조립하고 .ent 파일로 바로 내보내는 제작 도구.</p>
+          <ul class="tags"><li>엔트리</li><li>제작 도구</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/typo">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="web">
+        <div class="shot"><img src="thumbs/with.jpg" alt="나란히 기록 화면 — 오늘과 지난 날들" width="800" height="500" loading="lazy" decoding="async"><span class="cat">웹앱</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/with/">나란히 — 오늘의 기록</a></h3>
+          <p>오늘 하루를 짧게 남기는 기록장. 기록은 JSON으로 내보내 백업할 수 있어요.</p>
+          <ul class="tags"><li>일기</li><li>기록</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/with">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="game">
+        <div class="shot"><img src="thumbs/pasta.jpg" alt="파스타 마피아 시작 화면" width="800" height="500" loading="lazy" decoding="async"><span class="cat">게임</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/pasta/">파스타 마피아</a></h3>
+          <p>접시 사이에 숨은 먹물파스타를 찾아내는 추리 게임. 규칙을 스스로 배우는 봇과 겨뤄요.</p>
+          <ul class="tags"><li>추리</li><li>AI 봇</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/pasta">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="game">
+        <div class="shot"><img src="thumbs/shooter.jpg" alt="초능력 서바이벌 시작 화면 — NEON HEROES" width="800" height="500" loading="lazy" decoding="async"><span class="cat">게임</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/shooter/">초능력 서바이벌: 에볼루션</a></h3>
+          <p>일곱 가지 능력 중 하나를 골라 끝까지 버티는 네온 슈팅. 능력을 골라 키우는 재미가 있어요.</p>
+          <ul class="tags"><li>슈팅</li><li>Canvas</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/shooter">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="music">
+        <div class="shot"><img src="thumbs/song.jpg" alt="손맛 샘플러 화면 — 9개 드럼 패드" width="800" height="500" loading="lazy" decoding="async"><span class="cat">음악</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/song/">손맛 샘플러</a></h3>
+          <p>드럼킷을 손으로 두드리고 녹음해 루프로 돌리는 미니 샘플러. 첫 터치에 소리가 깨어나요.</p>
+          <ul class="tags"><li>Web Audio</li><li>드럼킷</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/song">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="web">
+        <div class="shot"><img src="thumbs/canvas.jpg" alt="Live Workspace 로그인 화면" width="800" height="500" loading="lazy" decoding="async"><span class="cat">웹앱</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/Canvas/">Live Workspace</a></h3>
+          <p>여럿이 동시에 그리는 웹 드로잉 작업실. 로그인하거나 게스트로 바로 시작할 수 있어요.</p>
+          <ul class="tags"><li>실시간 협업</li><li>Canvas</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/Canvas">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="web">
+        <div class="shot"><img src="thumbs/uri-ban.jpg" alt="우리반 광장 로그인 화면" width="800" height="500" loading="lazy" decoding="async"><span class="cat">웹앱</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/-/">우리반 광장</a></h3>
+          <p>방 코드로 모여 퀴즈 배틀·그림 맞히기·수다방을 즐기는 우리 반 공간. 기록은 계정에 쌓여요.</p>
+          <ul class="tags"><li>학급</li><li>미니게임</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="web">
+        <div class="shot"><img src="thumbs/nexus-os.jpg" alt="NEXUS Tablet OS 로그인 화면" width="800" height="500" loading="lazy" decoding="async"><span class="cat">웹앱</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/nexus-os/">NEXUS Tablet OS</a></h3>
+          <p>브라우저 안에서 켜지는 태블릿 운영체제 놀이. 음악·카메라·메모·캘린더가 한 화면에 모여 있어요.</p>
+          <ul class="tags"><li>UI 실험</li><li>가상 OS</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/nexus-os">코드</a></div>
+        </div>
+      </li>
+
+      <li class="card" data-cat="web">
+        <div class="shot"><img src="thumbs/log.jpg" alt="LOG 시작 화면 — 여행 영어 학습" width="800" height="500" loading="lazy" decoding="async"><span class="cat">웹앱</span></div>
+        <div class="body">
+          <h3><a target="_blank" rel="noopener" href="https://jini5098.github.io/LOG/">LOG — 여행 영어</a></h3>
+          <p>공항·호텔·식당·쇼핑·관광, 상황별로 여행 영어를 연습하는 학습 프로그램.</p>
+          <ul class="tags"><li>영어 학습</li><li>시뮬레이션</li></ul>
+          <div class="foot-row"><span class="open" aria-hidden="true"></span><a target="_blank" rel="noopener" class="code" href="https://github.com/jini5098/LOG">코드</a></div>
+        </div>
+      </li>
+    </ul>
+    <p class="empty" id="empty" hidden>이 갈래에는 아직 프로젝트가 없어요.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>윤진의 작업실 · 2026</p>
+    <p><a target="_blank" rel="noopener" href="https://github.com/jini5098">GitHub @jini5098</a></p>
+    <p class="fine">모든 프로젝트는 GitHub Pages에서 돌아가요. 설치 없이 브라우저에서 바로 열립니다.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#grid .card"));
+  var countEl = document.getElementById("count");
+  var emptyEl = document.getElementById("empty");
+
+  function applyFilter(cat) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var on = cat === "all" || card.getAttribute("data-cat") === cat;
+      card.hidden = !on;
+      if (on) shown++;
+    });
+    chips.forEach(function (chip) {
+      chip.setAttribute("aria-pressed", String(chip.getAttribute("data-filter") === cat));
+    });
+    if (countEl) countEl.textContent = shown + "개 보는 중";
+    if (emptyEl) emptyEl.hidden = shown !== 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      applyFilter(chip.getAttribute("data-filter") || "all");
+    });
+  });
+
+  var themeBtn = document.getElementById("theme");
+  function systemDark() {
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function syncAria() {
+    if (!themeBtn) return;
+    var isDark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && systemDark());
+    themeBtn.setAttribute("aria-label", isDark ? "밝은 테마로 바꾸기" : "어두운 테마로 바꾸기");
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
+      var now = root.getAttribute("data-theme");
+      var next = (now === "dark" || (!now && systemDark())) ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("jun-workshop-theme", next); } catch (e) {}
+      syncAria();
+    });
+  }
+  try {
+    var saved = localStorage.getItem("jun-workshop-theme");
+    if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
+  } catch (e) {}
+  syncAria();
+  applyFilter("all");
+})();
+</script>
 </body>
 </html>

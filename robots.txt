@@ -1,0 +1,11 @@
+# 윤진의 작업실 — https://jini5098.github.io/
+# 검색엔진은 모든 페이지를 수집해도 됩니다. 단, 아래 한 곳만 제외합니다.
+
+User-agent: *
+Allow: /
+
+# class.github.io 는 파이썬 코드가 그대로 보이는 종료 안내 페이지라
+# 검색 결과에 노출되지 않도록 막아 둡니다.
+Disallow: /class.github.io/
+
+Sitemap: https://jini5098.github.io/sitemap.xml
