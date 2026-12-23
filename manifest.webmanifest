@@ -1,0 +1,24 @@
+{
+  "name": "윤진의 작업실",
+  "short_name": "윤진의 작업실",
+  "description": "윤진(jini5098)이 직접 기획하고 코딩한 웹 앱·게임 24개와 오픈소스 저장소 모음",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
